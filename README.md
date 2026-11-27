@@ -1,4 +1,21 @@
-# React + TypeScript + Vite
+# Student course registration
+
+Run `npm install` and `npm run dev` to explore the course catalogue with fictional data.
+Selecting Register checks eligibility and saves active registrations in the browser's
+local storage. The initial mock seat counts already include the sample student's
+existing registrations. New registrations reduce the displayed seat count.
+Use My Registrations to see total credits and drop a course after confirmation;
+dropping restores its seat and saves the updated list.
+Registration data is local to the browser and is not shared with a server.
+Registration changes require browser support for the Web Locks API, available in
+secure contexts such as localhost. Tabs using this version coordinate changes;
+older open versions should be refreshed before making changes.
+Course schedules must use full weekday names and 24-hour `HH:mm` times, with the
+end after the start.
+
+Run `npm test` for the tests and `npm run build` for a production build.
+
+## Vite template
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
